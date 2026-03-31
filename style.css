@@ -1,0 +1,156 @@
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    text-align: center;
+    background: linear-gradient(135deg, #f9f3d8 0%, #d4f0c8 100%);
+    margin: 0;
+    padding: 20px;
+    min-height: 100vh;
+}
+
+.game-container {
+    max-width: 800px;
+    margin: 0 auto;
+    background: white;
+    padding: 30px;
+    border-radius: 20px;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.1);
+    position: relative;
+}
+
+h1 {
+    color: #8B6914;
+    margin-bottom: 20px;
+    text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.1);
+}
+
+.stats {
+    margin-bottom: 30px;
+    font-size: 18px;
+    color: #555;
+}
+
+.banana-button {
+    font-size: 80px;
+    border: none;
+    background: none;
+    cursor: pointer;
+    margin: 20px 0;
+    transition: all 0.2s;
+    animation: pulse 2s infinite;
+}
+
+.banana-button:hover {
+    transform: scale(1.15);
+    filter: brightness(1.2);
+}
+
+@keyframes pulse {
+    0% { transform: scale(1); }
+    50% { transform: scale(1.05); }
+    100% { transform: scale(1); }
+}
+
+.tabs {
+    display: flex;
+    justify-content: center;
+    gap: 10px;
+    margin-bottom: 20px;
+}
+
+.tab-btn {
+    padding: 10px 20px;
+    border: 2px solid #8B6914;
+    background: #f9f3d8;
+    color: #8B6914;
+    border-radius: 25px;
+    cursor: pointer;
+    transition: all 0.3s;
+}
+
+.tab-btn.active {
+    background: #8B6914;
+    color: white;
+}
+
+.tab-content {
+    display: none;
+}
+
+.tab-content.active {
+    display: block;
+}
+
+/* Магазин улучшений */
+.shop-item {
+    margin: 15px 0;
+    padding: 15px;
+    background: #fff9e6;
+    border-radius: 12px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.05);
+}
+
+.shop-item button {
+    background: #4CAF50;
+    color: white;
+    border: none;
+    padding: 8px 15px;
+    border-radius: 20px;
+    cursor: pointer;
+    transition: background 0.3s;
+}
+
+.shop-item button:disabled {
+    background: #cccccc;
+    cursor: not-allowed;
+}
+
+/* Вклады */
+.deposit-option {
+    background: #e8f5e8;
+    padding: 15px;
+    margin: 10px 0;
+    border-radius: 10px;
+    border-left: 5px solid #4CAF50;
+}
+
+.active-deposit {
+    background: #fff3cd;
+    padding: 10px;
+    margin: 5px 0;
+    border-radius: 8px;
+    border-left: 4px solid #ffc107;
+}
+
+/* Достижения */
+.achievement {
+    padding: 10px;
+    margin: 8px 0;
+    border-radius: 8px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.achievement.unlocked {
+    background: #d4edda;
+    border-left: 4px solid #28a745;
+}
+
+.achievement.locked {
+    background: #f8d7da;
+    border-left: 4px solid #dc3545;
+    opacity: 0.7;
+}
+
+/* Адаптивность */
+@media (max-width: 600px) {
+    .game-container {
+        padding: 15px;
+    }
+    .banana-button {
+        font-size: 60px;
+    }
+}

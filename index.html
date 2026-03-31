@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <title>Banana Clicker</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="game-container">
+        <h1>🍌 Banana Clicker 🍌</h1>
+
+        <!-- Счётчик бананов -->
+        <div class="stats">
+            <p>Бананов: <span id="bananas">0</span></p>
+            <p>Скорость: <span id="bps">0</span> бананов/сек</p>
+            <p>Всего собрано: <span id="total-bananas">0</span></p>
+        </div>
+
+        <!-- Кнопка клика -->
+        <button id="banana-btn" class="banana-button">🍌</button>
+
+        <!-- Вкладки интерфейса -->
+        <div class="tabs">
+            <button class="tab-btn active" data-tab="shop">Магазин</button>
+            <button class="tab-btn" data-tab="deposits">Вклады</button>
+            <button class="tab-btn" data-tab="achievements">Достижения</button>
+        </div>
+
+        <!-- Магазин улучшений -->
+        <div id="shop" class="tab-content active">
+            <h2>Магазин улучшений</h2>
+            <div id="shop-items"></div>
+        </div>
+
+        <!-- Система вкладов -->
+        <div id="deposits" class="tab-content">
+            <h2>Система вкладов</h2>
+            <div class="deposit-info">
+                <p>Доступные бананы для вклада: <span id="available-for-deposit">0</span></p>
+                <div id="deposit-options"></div>
+                <div id="active-deposits"></div>
+            </div>
+        </div>
+
+        <!-- Достижения -->
+        <div id="achievements" class="tab-content">
+            <h2>Достижения</h2>
+            <div id="achievement-list"></div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
